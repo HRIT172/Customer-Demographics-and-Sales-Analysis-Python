@@ -32,4 +32,4 @@ This project performs end-to-end Data Cleaning and Exploratory Data Analysis (ED
 # Repository Structure
 
 • README.md — Project documentation, methodology, and business insights.
-• *.ipynb — Jupyter Notebook containing the complete Python code, data cleaning steps, and visualizations.
+• *.ipynb — Jupyter Notebook containing the complete Python code, data cleaning steps, and visualizations..
